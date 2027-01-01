@@ -1,4 +1,4 @@
-<img width="1344" height="756" alt="doc" src="https://github.com/user-attachments/assets/f01b3a64-25a9-4fc1-88ba-ae209bb21429" />
+
 
 # Overlay Nuker & Link Scanner
 
@@ -7,7 +7,7 @@ A lightweight **Tampermonkey userscript** and **browser extension** (Manifest V3
 ## Example
 Removes social-lock modals like this **"Follow on X" + "Paste the link to my post"** overlay:
 
-![Example of bypassed follow-gate overlay](./example.png)
+<img width="1344" height="756" alt="doc" src="https://github.com/user-attachments/assets/f01b3a64-25a9-4fc1-88ba-ae209bb21429" />
 
 ## Features
 * **Auto-Detection:** Uses a debounced `MutationObserver` to catch static and dynamically injected modals matching common follow-gate phrases (e.g., *"Follow on X"*, *"Paste the link"*, *"Follow to unlock"*).
